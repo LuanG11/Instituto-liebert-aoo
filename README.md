@@ -7,6 +7,15 @@ Curso de Ciência da Computação
 Professor: Celso Barreto da Silva  
 Ano: 2026
 
+## Vídeo-pitch
+
+A apresentação demonstra o problema, a solução proposta, a inovação do encaixe assistido, os artefatos de modelagem e as principais decisões técnicas da equipe.
+
+- [Assistir ao vídeo-pitch no YouTube](https://www.youtube.com/watch?v=TJHw7Ztatxo)
+- [Apresentação em PowerPoint](pitch/Instituto_Liebert_Video_Pitch.pptx)
+- [Apresentação em PDF](pitch/Instituto_Liebert_Video_Pitch.pdf)
+- [Acessar os materiais do pitch](pitch/)
+
 ## Sobre o projeto
 
 O Instituto Liebert é uma proposta de plataforma web destinada à gestão de profissionais da Psicologia, contemplando cadastros, controle de acesso, agenda, atendimentos, auditoria e notificações. O projeto apresenta um dossiê integrado de modelagem orientada a objetos para orientar uma futura implementação do sistema.
